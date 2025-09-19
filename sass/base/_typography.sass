@@ -1,0 +1,79 @@
+@font-face 
+    font-family: "Poppins"
+    src: url('../fonts/Poppins-Regular.ttf')
+    font-weight: regular
+    font-style: normal
+
+@font-face 
+    font-family: "Roboto"
+    src: url('../fonts/Roboto-Regular.ttf')
+    font-weight: regular
+    font-style: normal
+    
+//Основной заголовок
+.title-first
+    font-family: "Roboto"
+    color: $color-white
+    font-size: 4.8rem
+    line-height: 5.76rem
+
+//Заголовок второго уровня
+.title-secondary
+    font-family: "Roboto"
+    font-size: 3.6rem
+    line-height: 4.3rem
+    margin-bottom: 1rem
+    &_brown
+        color: $color-brown
+    &_orange
+        color: $color-orange
+
+
+
+//Заголовок третьего уровня (вторая секция)
+.title-third
+    font-family: "Poppins"
+    font-size: 1.4rem
+    line-height: 2rem
+    letter-spacing: .2rem
+    text-transform: uppercase
+    &_orange
+        color: $color-orange
+    &_white
+        color: $color-white
+
+
+
+//Заголовок четвертого уровня
+.title-forth
+    font-family: "Roboto"
+    color: $color-brown
+    font-size: 2rem
+    line-height: 2.4rem
+
+
+
+.paragraph
+    font-size: 1.6rem
+    font-family: "Poppins"
+    line-height: 2.5rem
+    a
+        text-decoration: none
+        color: $color-brown
+        @include respond(tab-land)
+            font-size: 1.8rem
+    &_grey
+        color: $color-grey
+    &_brown
+        color: $color-brown
+    &_white
+        color: $color-white
+    
+
+.paragraph-description
+    color: $color-brown
+    font-size: 1.4rem
+    font-family: "Poppins"
+    line-height: 2rem
+    @include respond(tab-land)
+        font-size: 1.5rem

@@ -1,0 +1,67 @@
+.cards-box
+
+
+    &__row
+        display: flex
+        justify-content: center
+        &_1
+            margin-bottom: 1.6rem
+            @include respond(tab-land)
+                margin-bottom: 3rem
+        &_2
+            margin-bottom: 2rem
+            @include respond(tab-land)
+                margin-bottom: 3rem
+
+        
+    &__item
+        width: 37.9rem
+        height: 47.3rem
+        border-radius: 1rem
+        display: flex
+        justify-content: center
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.6)
+        &:not(:last-child)
+            margin-right: 1.6rem
+        @include respond(tab-land)
+            width: 30rem
+            height: 40rem
+            &:not(:last-child)
+                margin-right: 3rem
+        @include respond(tab-port)
+            width: 20rem
+            height: 30rem
+
+        &_1
+            background: url(../img/cards-box-img1.jpg) center / cover no-repeat
+        &_2
+            background: url(../img/cards-box-img2.jpg) center / cover no-repeat
+        &_3
+            background: url(../img/cards-box-img3.jpg) center / cover no-repeat
+        &_4
+            background: url(../img/cards-box-img4.jpg) center / cover no-repeat
+        &_5
+            background: url(../img/cards-box-img5.jpg) center / cover no-repeat
+        &_6
+            background: url(../img/cards-box-img6.jpg) center / cover no-repeat
+    &__text
+        color: $color-white
+        max-width: 25rem
+        text-align: center 
+        padding-top: 20%
+    &__title
+        font-family: "Roboto"
+        font-size: 3.5rem
+        line-height: 3.4rem
+        margin-bottom: 1rem
+    &__description
+        font-family: "Poppins"
+        font-size: 1.6rem
+        ul > li
+            margin-bottom: 2rem
+            a
+                text-decoration: none
+                color: $color-white
+
+
+

@@ -1,0 +1,101 @@
+.footer
+    font-family: "Poppins"
+    font-size: 1.4rem
+    padding: 8rem 0
+    height: 56.7rem
+    background: $color-brown
+    @include respond(tab-land)
+        padding: 5rem 5rem
+        height: 50rem
+
+    &__logo
+        width: 16rem
+        height: 4.8rem
+        margin-bottom: 7.6rem
+    &__row
+        max-width: 116.8rem
+        margin: 0 auto
+        &_1
+        &_2
+            display: flex
+            margin-bottom: 3.1rem
+            @include respond(tab-land)
+                margin-bottom: 1rem
+
+        &_3    
+    &__list
+        &:not(:last-child)
+            width: 22rem
+        &:last-child
+            width: 45.8rem
+
+        list-style: none
+        display: flex
+        flex-direction: column
+        &:not(:last-child)
+            margin-right: 1.6rem
+
+    &__title
+        text-transform: uppercase
+        text-decoration: none
+        line-height: 2rem
+        color: $color-orange
+        letter-spacing: .2rem
+        margin-bottom: .9rem
+
+
+    &__item
+        
+        color: $color-white
+        line-height: 2rem
+        text-decoration: none
+        letter-spacing: .2rem
+        display: inline-block
+        &:not(:last-child)
+            margin-bottom: .9rem
+        &_rights
+            margin-bottom: 0 !important
+            a
+                margin-right: 1rem
+
+
+    &__rights
+        display: flex
+        justify-content: space-between
+        align-items: flex-end
+        height: 2.4rem
+        padding-top: 1rem
+        img
+            width: 2.4rem
+            height: 2.4rem
+            &:not(:last-child)
+                margin-right: 2rem
+    
+    &__link
+        &:link, &:visited
+            color: $color-white
+            line-height: 2rem
+            text-decoration: none
+            letter-spacing: .2rem
+            display: inline-block
+            transition: all .3s
+        &:active
+        &:hover
+            transform: rotate(5deg) scale(1.2)
+
+  
+.form
+    position: relative
+    height: 5.3rem
+    &__input
+        width: 100%
+        height: 100%
+        border-radius: .8rem
+        border: none
+        padding-left: 2rem
+        &:focus
+            outline: none
+    &__btn
+        position: absolute
+        right: 1rem
+        bottom: 1rem

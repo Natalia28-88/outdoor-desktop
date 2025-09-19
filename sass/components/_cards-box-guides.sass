@@ -1,0 +1,66 @@
+.cards-box-guides
+    max-width: 56.8rem
+    &:not(:last-child)
+        margin-right: 3.2rem
+    a
+        text-decoration: none
+        color: $color-brown
+    &__main-card
+    &__descr
+        display: flex
+        justify-content: space-between
+        align-items: center
+    &__wrapper
+        display: flex
+    &__img
+        width: 56.8rem
+        height: 31.9rem
+        border-radius: 2rem
+        margin-bottom: 2rem
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.4)
+        @include respond(tab-land)
+            width: 42rem
+            height: 25rem
+
+
+    &__description
+        font-size: 2rem
+        font-family: "Poppins"
+        line-height: 2.4rem
+        max-width: 46.5rem
+        margin-bottom: 1.2rem
+    &__person
+
+    &__info
+        display: flex
+        justify-content: space-between
+        align-items: center
+
+    &__person-photo
+        width: 5rem
+        height: 5rem
+        margin-right: 1.2rem
+        @include respond(tab-land)
+            margin-right: 3rem
+
+    &__name
+        display: block
+        
+        &_1
+            font-family: "Roboto"
+            font-size: 1.4rem
+            color: $color-brown
+            line-height: 1.82rem
+        &_2
+            font-family: "Poppins"
+            font-size: 1.2rem
+            color: $color-orange
+            line-height: 1.54rem
+    &__date
+        font-family: "Poppins"
+        font-size: 1.3rem
+        color: $color-middle-grey
+    
+
+
+

@@ -1,0 +1,26 @@
+.wrapper
+    display: flex
+    align-items: center
+    padding: 5% 5%
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px
+
+
+
+
+    a
+        text-decoration: none
+        color: $color-brown
+    &__left
+        margin-right: 10.4rem
+        @include respond(tab-land)
+            margin-right: 5rem
+    &__img
+        width: 60rem
+        @include respond(tab-land)
+            width: 40rem
+        @include respond(tab-port)
+            width: 30rem
+
+
+    &__right
+        max-width: 50rem
