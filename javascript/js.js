@@ -23,11 +23,11 @@ navList.addEventListener("mouseover", function (e) {
     const siblings = link
       .closest(".navigation__nav")
       .querySelectorAll(".navigation__link");
-    siblings.forEach((el) => {
-      if (el !== link) {
-        el.style.opacity = 0.5;
-      }
-    });
+    // siblings.forEach((el) => {
+    //   if (el !== link) {
+    //     el.style.opacity = 0.5;
+    //   }
+    // });
   }
 });
 //slider
@@ -115,35 +115,38 @@ document.addEventListener("DOMContentLoaded", function () {
   console.log("Страница загрузилась");
 });
 
-
 //burger-menu
 
-window.addEventListener('DOMContentLoaded', () => {
-  const menu = document.querySelector('.navigation__nav'),
-  menuItem = document.querySelectorAll('.navigation__item'),
-  hamburger = document.querySelector('.hamburger');
+window.addEventListener("DOMContentLoaded", () => {
+  const menu = document.querySelector(".navigation__nav"),
+    menuItem = document.querySelectorAll(".navigation__item"),
+    hamburger = document.querySelector(".hamburger");
 
-  hamburger.addEventListener('click', () => {
-      hamburger.classList.toggle('hamburger_active');
-      menu.classList.toggle('nav-menu_active');
+  hamburger.addEventListener("click", () => {
+    hamburger.classList.toggle("hamburger_active");
+    menu.classList.toggle("nav-menu_active");
   });
 
-  menuItem.forEach(item => {
-      item.addEventListener('click', () => {
-          hamburger.classList.toggle('hamburger_active');
-          menu.classList.toggle('nav-menu_active');
-      })
-  })
-})
-
-
-$(document).ready(function(){
-$("a[href*='#']").on("click", function(e){
-  var anchor = $(this);
-  $('html, body').stop().animate({
-    scrollTop: $(anchor.attr('href')).offset().top
-  }, 777);
-  e.preventDefault();
-  return false;
+  menuItem.forEach((item) => {
+    item.addEventListener("click", () => {
+      hamburger.classList.toggle("hamburger_active");
+      menu.classList.toggle("nav-menu_active");
+    });
+  });
 });
+
+$(document).ready(function () {
+  $("a[href*='#']").on("click", function (e) {
+    var anchor = $(this);
+    $("html, body")
+      .stop()
+      .animate(
+        {
+          scrollTop: $(anchor.attr("href")).offset().top,
+        },
+        777
+      );
+    e.preventDefault();
+    return false;
+  });
 });
